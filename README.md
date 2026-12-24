@@ -15,8 +15,16 @@ built for both Intel and Apple silicon Macs.
 ## Install
 
 1. Download the zip from Releases and unzip it.
-2. Right-click the app and choose Open. It isn't notarized by Apple, so macOS may block a double-click.
+2. Open the app and approve it as described below.
 3. Choose your unit at the top of the window.
+
+> **This app is not signed with an Apple developer certificate**, so macOS blocks it the first time.
+> You have to approve it once:
+>
+> 1. Open the app, and close the warning.
+> 2. Go to **Privacy & Security** in System Settings. On macOS 12 Monterey this is
+>    **System Preferences → Security & Privacy → General**.
+> 3. Click **Open Anyway** next to the message about FP10 Control for Mac, and confirm.
 
 Choose S/PDIF as the clock source only with a digital source connected.
 
